@@ -8,14 +8,14 @@
 </h3>
 
 <h5 align="center">
-    <a href="https://xg-chu.site">Xuangeng Chu</a><sup>*1</sup>&emsp;
-    <a href="https://ruicongliu.github.io">Ruicong Liu</a><sup>*1&dagger;</sup>&emsp;
-    <a href="https://hyf015.github.io">Yifei Huang</a><sup>1</sup>&emsp;
+    <a href="https://xg-chu.site">Xuangeng Chu</a><sup>*1,2</sup>&emsp;
+    <a href="https://ruicongliu.github.io">Ruicong Liu</a><sup>*1,2&dagger;</sup>&emsp;
+    <a href="https://hyf015.github.io">Yifei Huang</a><sup>1,2</sup>&emsp;
     <a href="https://scholar.google.com/citations?user=5mbpi0kAAAAJ&hl=zh-TW">Yun Liu</a><sup>2</sup>&emsp;
     <a href="https://puckikk1202.github.io">Yichen Peng</a><sup>3</sup>&emsp;
     <a href="http://www.bozheng-lab.com">Bo Zheng</a><sup>2</sup>
     <br>
-    <sup>1</sup>Shanda AI Research Tokyo, The University of Tokyo,
+    <sup>1</sup>The University of Tokyo,
     <sup>2</sup>Shanda AI Research Tokyo,
     <sup>3</sup>Institute of Science Tokyo
     <br>
